@@ -1,11 +1,19 @@
 {
-  "rs_stzagora": "https://stzagora-rs.justice.bg/bg/11355",
-  "rs_kazanlak": "https://kazanlak-rs.justice.bg/bg/7435",
-  "rs_radnevo": "https://radnevo-rs.justice.bg/bg/10235",
-  "rs_chirpan": "https://chirpan-rs.justice.bg/bg/12335",
-  "rs_galabovo": "https://galabovo-rs.justice.bg/bg/6245",
-  "rs_haskovo": "https://haskovo-rs.justice.bg/bg/12055",
-  "rs_dimitrovgrad": "https://dimitrovgrad-rs.justice.bg/bg/6455",
-  "rs_svilengrad": "https://svilengrad-rs.justice.bg/bg/10725",
-  "rs_harmanli": "https://harmanli-rs.justice.bg/bg/11985"
+ "rs_stzagora": "https://stzagora-rs.justice.bg/bg/11355",
+ "rs_kazanlak": "https://kazanlak-rs.justice.bg/bg/7435",
+ "rs_radnevo": "https://radnevo-rs.justice.bg/bg/10235",
+ "rs_chirpan": "https://chirpan-rs.justice.bg/bg/12335",
+ "rs_galabovo": "https://galabovo-rs.justice.bg/bg/6245",
+ "rs_haskovo": "https://haskovo-rs.justice.bg/bg/12055",
+ "rs_dimitrovgrad": "https://dimitrovgrad-rs.justice.bg/bg/6455",
+ "rs_svilengrad": "https://svilengrad-rs.justice.bg/bg/10725",
+ "rs_harmanli": "https://harmanli-rs.justice.bg/bg/11985",
+ "rs_burgas": "https://burgas-rs.justice.bg/bg/5335",
+ "rs_aytos": "https://aytos-rs.justice.bg/bg/4705",
+ "rs_karnobat": "https://karnobat-rs.justice.bg/bg/7575",
+ "rs_nesebar": "https://nesebar-rs.justice.bg/bg/8905",
+ "rs_pomorie": "https://pomorie-rs.justice.bg/bg/9955",
+ "rs_sredets": "https://sredets-rs.justice.bg/bg/11285",
+ "rs_tsarevo": "https://tsarevo-rs.justice.bg/bg/12125",
+ "rs_mtarnovo": "https://mtarnovo-rs.justice.bg/bg/8625"
 }
